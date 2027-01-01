@@ -43,15 +43,3 @@
   background: var(--kg-primary);
   color: var(--kg-on-primary);
 }
-
-/* The diamond tile wall. Size it with --kg-tile-size. */
-:where(.kg-tiles) {
-  --_gap: 4px;
-  --_edge: 6px;
-  background-color: var(--kg-tile-a);
-  background-image:
-    linear-gradient(45deg, transparent calc(50% - var(--_gap)), var(--kg-tile-gap) 0 calc(50% + var(--_gap)), var(--kg-tile-edge) 0 calc(50% + var(--_edge)), transparent 0),
-    linear-gradient(-45deg, transparent calc(50% - var(--_gap)), var(--kg-tile-gap) 0 calc(50% + var(--_gap)), var(--kg-tile-edge) 0 calc(50% + var(--_edge)), transparent 0),
-    conic-gradient(from -45deg, var(--kg-tile-a) 25%, var(--kg-tile-b) 0 50%, var(--kg-tile-a) 0 75%, var(--kg-tile-b) 0);
-  background-size: var(--kg-tile-size, 240px) var(--kg-tile-size, 240px);
-}

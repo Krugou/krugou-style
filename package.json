@@ -2,7 +2,7 @@
   "name": "krugou-style",
   "version": "0.0.0-development",
   "private": true,
-  "description": "Indigo tile color scheme and Mona Sans for any CSS or Tailwind project",
+  "description": "Indigo color scheme and Mona Sans for any CSS or Tailwind project",
   "repository": "github:Krugou/krugou-style",
   "exports": {
     ".": "./krugou.css",

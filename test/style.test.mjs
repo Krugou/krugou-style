@@ -68,7 +68,7 @@ test('Tailwind v4 and v3 expose every role and shade', async () => {
   assert.deepEqual(v4.sort(), names.sort());
   const known = { ...scale, ...themes.dark };
   for (const [, v] of read('tailwind.css').matchAll(/var\((--kg-[\w-]+)\)/g)) assert.ok(known[v], v);
-  for (const r of Object.keys(themes.dark).filter((k) => !k.includes('tile'))) assert.ok(names.includes(r.slice(5)), r);
+  for (const r of Object.keys(themes.dark)) assert.ok(names.includes(r.slice(5)), r);
 });
 
 const html = '<div class="bg-canvas text-krugou-300 bg-primary/50 border-line font-sans"></div>';

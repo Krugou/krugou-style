@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krugou Style</title>
-<meta name="description" content="An indigo tile color scheme and Mona Sans for any CSS or Tailwind project.">
+<meta name="description" content="An indigo color scheme and Mona Sans for any CSS or Tailwind project.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%236e66d1' d='M16 1 31 16 16 31 1 16z'/></svg>">
 <link rel="stylesheet" href="./krugou.css">
 <style>
@@ -12,12 +12,11 @@
   body { margin: 0; }
   h1, h2, h3, p { margin: 0; }
   .wrap { width: min(100% - 32px, 1040px); margin-inline: auto; }
-  .hero { padding-block: clamp(64px, 14vw, 160px); }
-  .panel { background: var(--kg-canvas); padding: clamp(24px, 5vw, 48px); border-radius: 8px; max-width: 680px; }
+  .hero { padding-block: clamp(48px, 10vw, 112px) 16px; }
   h1 { font-size: clamp(2.5rem, 7vw, 5rem); font-weight: 800; font-stretch: 125%; line-height: 1; }
   h2 { font-size: 1.75rem; }
   h3 { font-size: 1.125rem; font-weight: 650; font-stretch: 100%; }
-  .panel p { margin-block: 20px 28px; font-size: 1.125rem; color: var(--kg-muted); }
+  .hero p { margin-block: 20px 28px; max-width: 60ch; font-size: 1.125rem; color: var(--kg-muted); }
   section { padding-block: 32px; }
   section > h2 { margin-bottom: 20px; }
   main { padding-block: 32px 64px; }
@@ -42,16 +41,16 @@
 </style>
 </head>
 <body>
-<header class="kg-tiles hero">
-  <div class="wrap"><div class="panel">
+<header class="hero">
+  <div class="wrap">
     <h1>Krugou Style</h1>
-    <p>An indigo tile color scheme and Mona Sans for any CSS or Tailwind project.</p>
+    <p>An indigo color scheme and Mona Sans for any CSS or Tailwind project.</p>
     <div class="row">
       <a class="btn primary" href="https://github.com/Krugou/krugou-style#install">Install</a>
       <a class="btn outline" href="https://github.com/Krugou/krugou-style/blob/main/GUIDELINES.md">Guidelines</a>
       <button class="btn outline" id="theme" type="button">Light theme</button>
     </div>
-  </div></div>
+  </div>
 </header>
 <main class="wrap">
   <section><h2>Colors</h2>

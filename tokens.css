@@ -3,7 +3,7 @@
    or on any element to theme just that part of the page. */
 
 :root {
-  /* Indigo: the tiles. 500, 700, 900 and 950 come straight from the photo. */
+  /* Indigo. 500, 700, 900 and 950 come straight from the photo. */
   --kg-indigo-50: #f1f1fe;
   --kg-indigo-100: #e4e3fd;
   --kg-indigo-200: #cdcaf9;
@@ -16,7 +16,7 @@
   --kg-indigo-900: #1d1573;
   --kg-indigo-950: #100662;
 
-  /* Ink: the shadows between the tiles. 900 and 950 come from the photo. */
+  /* Ink: deep navy neutrals. 900 and 950 come from the photo. */
   --kg-ink-50: #f5f6fb;
   --kg-ink-100: #e8e9f3;
   --kg-ink-200: #d0d3e3;
@@ -51,10 +51,6 @@
   --kg-success: #4ade9b;
   --kg-warning: #f5c451;
   --kg-danger: #ff8095;
-  --kg-tile-a: var(--kg-indigo-900);
-  --kg-tile-b: var(--kg-indigo-700);
-  --kg-tile-edge: var(--kg-indigo-500);
-  --kg-tile-gap: var(--kg-ink-950);
 }
 
 /* Keep this block identical to the one inside the media query below. */
@@ -75,10 +71,6 @@
   --kg-success: #0b6e44;
   --kg-warning: #7d5100;
   --kg-danger: #b81f45;
-  --kg-tile-a: var(--kg-indigo-100);
-  --kg-tile-b: var(--kg-indigo-200);
-  --kg-tile-edge: #ffffff;
-  --kg-tile-gap: var(--kg-indigo-300);
 }
 
 @media (prefers-color-scheme: light) {
@@ -99,9 +91,5 @@
     --kg-success: #0b6e44;
     --kg-warning: #7d5100;
     --kg-danger: #b81f45;
-    --kg-tile-a: var(--kg-indigo-100);
-    --kg-tile-b: var(--kg-indigo-200);
-    --kg-tile-edge: #ffffff;
-    --kg-tile-gap: var(--kg-indigo-300);
   }
 }

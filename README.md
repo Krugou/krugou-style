@@ -1,6 +1,6 @@
 # Krugou Style
 
-An indigo tile color scheme and Mona Sans for any CSS or Tailwind project. Dark by default, with a light theme.
+An indigo color scheme and Mona Sans for any CSS or Tailwind project. Dark by default, with a light theme.
 
 [Demo](https://krugou.github.io/krugou-style/?ref=github-readme) · [Design guidelines](GUIDELINES.md)
 
@@ -9,17 +9,17 @@ An indigo tile color scheme and Mona Sans for any CSS or Tailwind project. Dark 
 Each release is a Git tag, so npm can install it straight from GitHub:
 
 ```sh
-npm install github:Krugou/krugou-style#semver:^1
+npm install github:Krugou/krugou-style#semver:^2
 ```
 
-To get a newer 1.x release later, run the same command again.
+To get a newer 2.x release later, run the same command again.
 
 ## Use it
 
 ### Plain CSS, no install
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Krugou/krugou-style@1/krugou.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Krugou/krugou-style@2/krugou.css">
 ```
 
 ```css
@@ -63,7 +63,7 @@ Also load `krugou.css`, either with the `<link>` above or by importing `krugou-s
 | `krugou.css` | Font, tokens and page defaults |
 | `tokens.css` | Colors and font names only |
 | `fonts.css` | Mona Sans only |
-| `base.css` | Page defaults and `.kg-tiles`; needs `tokens.css` |
+| `base.css` | Page defaults; needs `tokens.css` |
 
 ## Themes
 

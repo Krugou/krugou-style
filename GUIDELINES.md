@@ -2,7 +2,7 @@
 
 Rules for any person or agent building an interface with `krugou-style`.
 
-The look is a wall of indigo diamond tiles in a dark room: deep navy shadow, saturated violet faces and a thin lit edge. Most of a screen is shadow. Indigo marks what matters.
+The colors come from indigo tiles in a dark room: deep navy shadow and saturated violet. Most of a screen is shadow. Indigo marks what matters.
 
 ## Color
 
@@ -56,15 +56,9 @@ Mona Sans for everything, `--kg-font-mono` for code only.
 ## Space and shape
 
 - Space in steps of 4px. Use 16px inside small cards, 24px inside large ones, and 64px or more between page sections.
-- Corners are nearly square, like the tiles: 4px on controls, 8px on cards. No pills.
+- Corners are nearly square, 4px on controls, 8px on cards. No pills.
+- Backgrounds are a single flat color from a role. No background images, patterns or gradients.
 - Show depth with surface colors and a 1px line. Do not add drop shadows or glows.
-
-## The tile wall
-
-Add `class="kg-tiles"` and set `--kg-tile-size` (240px by default).
-
-- Use it once per page, for a hero, title screen or empty state.
-- Never put text straight on it. Put the text on a `canvas` or `surface` panel.
 
 ## Interaction
 

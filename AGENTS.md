@@ -16,7 +16,7 @@ A CSS package with no build step. Other repos install it from its Git tags, and 
 | --- | --- |
 | `tokens.css` | Every color. The only place a hex value may appear |
 | `fonts.css`, `fonts/` | Mona Sans |
-| `base.css` | Zero-specificity page defaults and `.kg-tiles` |
+| `base.css` | Zero-specificity page defaults |
 | `krugou.css` | Entry for plain CSS |
 | `tailwind.css` | Entry for Tailwind v4 |
 | `tailwind-preset.cjs` | Preset for Tailwind v3 |
