@@ -2,7 +2,7 @@
 
 An indigo tile color scheme and Mona Sans for any CSS or Tailwind project. Dark by default, with a light theme.
 
-[Demo](https://krugou.github.io/krugou-style/) · [Design guidelines](GUIDELINES.md)
+[Demo](https://krugou.github.io/krugou-style/?ref=github-readme) · [Design guidelines](GUIDELINES.md)
 
 ## Install
 
