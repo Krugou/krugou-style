@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krugou Style</title>
+<meta name="description" content="An indigo tile color scheme and Mona Sans for any CSS or Tailwind project.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%236e66d1' d='M16 1 31 16 16 31 1 16z'/></svg>">
+<link rel="stylesheet" href="./krugou.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  h1, h2, h3, p { margin: 0; }
+  .wrap { width: min(100% - 32px, 1040px); margin-inline: auto; }
+  .hero { padding-block: clamp(64px, 14vw, 160px); }
+  .panel { background: var(--kg-canvas); padding: clamp(24px, 5vw, 48px); border-radius: 8px; max-width: 680px; }
+  h1 { font-size: clamp(2.5rem, 7vw, 5rem); font-weight: 800; font-stretch: 125%; line-height: 1; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.125rem; font-weight: 650; font-stretch: 100%; }
+  .panel p { margin-block: 20px 28px; font-size: 1.125rem; color: var(--kg-muted); }
+  section { padding-block: 32px; }
+  section > h2 { margin-bottom: 20px; }
+  main { padding-block: 32px 64px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: background-color 150ms; }
+  .btn.primary { background: var(--kg-primary); color: var(--kg-on-primary); }
+  .btn.primary:hover { background: var(--kg-primary-hover); }
+  .btn.outline { background: transparent; border-color: var(--kg-line-strong); color: var(--kg-fg); }
+  .btn.outline:hover { background: var(--kg-raised); }
+  .scale { display: grid; grid-template-columns: repeat(11, 1fr); margin-block: 8px 24px; }
+  .scale div { min-width: 0; font-size: .875rem; font-variant-numeric: tabular-nums; color: var(--kg-muted); }
+  .scale i { display: block; height: 72px; margin-bottom: 6px; box-shadow: inset 0 0 0 1px var(--kg-line); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+  .card { background: var(--kg-surface); border: 1px solid var(--kg-line); border-radius: 8px; padding: 24px; display: grid; gap: 14px; align-content: start; }
+  .muted { color: var(--kg-muted); }
+  label { display: grid; gap: 6px; font-weight: 600; }
+  input { min-height: 44px; width: 100%; padding: 0 12px; font-size: 1rem; background: var(--kg-canvas); color: var(--kg-fg); border: 1px solid var(--kg-line-strong); border-radius: 4px; }
+  .type p { overflow-wrap: anywhere; }
+  pre { margin: 0; padding: 16px; overflow-x: auto; background: var(--kg-surface); border: 1px solid var(--kg-line); border-radius: 8px; font-size: .875rem; }
+  @media (max-width: 600px) { .scale { grid-template-columns: repeat(6, 1fr); row-gap: 12px; } }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<header class="kg-tiles hero">
+  <div class="wrap"><div class="panel">
+    <h1>Krugou Style</h1>
+    <p>An indigo tile color scheme and Mona Sans for any CSS or Tailwind project.</p>
+    <div class="row">
+      <a class="btn primary" href="https://github.com/Krugou/krugou-style#install">Install</a>
+      <a class="btn outline" href="https://github.com/Krugou/krugou-style/blob/main/GUIDELINES.md">Guidelines</a>
+      <button class="btn outline" id="theme" type="button">Light theme</button>
+    </div>
+  </div></div>
+</header>
+<main class="wrap">
+  <section><h2>Colors</h2>
+    <h3>Indigo</h3><div class="scale" data-scale="indigo"></div>
+    <h3>Ink</h3><div class="scale" data-scale="ink"></div>
+  </section>
+  <section><h2>In use</h2><div class="cards">
+    <div class="card"><h3>New game</h3>
+      <label>Player name <input value="Väinö" autocomplete="off"></label>
+      <div class="row"><button class="btn primary" type="button">Play</button><button class="btn outline" type="button">Settings</button></div></div>
+    <div class="card"><h3>Text and status</h3>
+      <p>Body text with <a href="#type">a link</a> in it.</p><p class="muted">Muted text for details.</p>
+      <p style="color:var(--kg-success)">✓ Saved</p><p style="color:var(--kg-warning)">! Connection is slow</p><p style="color:var(--kg-danger)">✕ Could not load</p></div>
+  </div></section>
+  <section id="type" class="type"><h2>Mona Sans</h2>
+    <p style="font-size:clamp(1.5rem,5vw,3rem);font-weight:800;font-stretch:125%;line-height:1.2">Wide and heavy, Åäö 0123</p>
+    <p style="font-size:clamp(1.5rem,5vw,3rem);font-weight:400;line-height:1.2">Normal width, regular</p>
+    <p style="font-size:clamp(1.5rem,5vw,3rem);font-weight:300;font-stretch:75%;line-height:1.2">Narrow and light</p>
+    <p style="font-size:clamp(1.5rem,5vw,3rem);font-style:italic;line-height:1.2">Italic</p>
+  </section>
+  <section><h2>Add it to a project</h2><div class="cards">
+    <pre><code>/* Tailwind v4 */
+@import 'tailwindcss';
+@import 'krugou-style/tailwind.css';</code></pre>
+    <pre><code>/* Plain CSS */
+@import 'krugou-style';</code></pre>
+  </div></section>
+</main>
+<script>
+  for (const el of document.querySelectorAll('[data-scale]'))
+    for (const s of [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950])
+      el.insertAdjacentHTML('beforeend', `<div><i style="background:var(--kg-${el.dataset.scale}-${s})"></i>${s}</div>`);
+  const button = document.getElementById('theme');
+  button.onclick = () => {
+    const light = document.documentElement.dataset.theme !== 'light';
+    document.documentElement.dataset.theme = light ? 'light' : 'dark';
+    button.textContent = light ? 'Dark theme' : 'Light theme';
+  };
+</script>
+</body>
+</html>

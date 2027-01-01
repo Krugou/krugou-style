@@ -1,0 +1,36 @@
+{
+  "name": "krugou-style",
+  "version": "0.0.0-development",
+  "private": true,
+  "description": "Indigo tile color scheme and Mona Sans for any CSS or Tailwind project",
+  "repository": "github:Krugou/krugou-style",
+  "exports": {
+    ".": "./krugou.css",
+    "./*.css": "./*.css",
+    "./tailwind-preset": "./tailwind-preset.cjs",
+    "./fonts/*": "./fonts/*",
+    "./GUIDELINES.md": "./GUIDELINES.md",
+    "./package.json": "./package.json"
+  },
+  "style": "./krugou.css",
+  "files": [
+    "*.css",
+    "tailwind-preset.cjs",
+    "fonts",
+    "GUIDELINES.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "tailwindcss3": "npm:tailwindcss@^3.4.19",
+    "vite": "^8.4.6"
+  }
+}

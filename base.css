@@ -1,0 +1,57 @@
+/* Page defaults. :where() keeps specificity at zero, so a project's own
+   rules always win, whatever selector they use. */
+
+:where(html) {
+  background: var(--kg-canvas);
+  color: var(--kg-fg);
+  font-family: var(--kg-font-sans);
+  line-height: 1.6;
+}
+
+:where([data-theme]) {
+  background-color: var(--kg-canvas);
+  color: var(--kg-fg);
+}
+
+:where(h1, h2, h3, h4) {
+  font-weight: 750;
+  font-stretch: 112%;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+:where(a) {
+  color: var(--kg-accent);
+  text-underline-offset: 0.2em;
+}
+
+:where(button, input, select, textarea) {
+  font-family: inherit;
+}
+
+:where(code, kbd, pre, samp) {
+  font-family: var(--kg-font-mono);
+}
+
+:where(:focus-visible) {
+  outline: 2px solid var(--kg-ring);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--kg-primary);
+  color: var(--kg-on-primary);
+}
+
+/* The diamond tile wall. Size it with --kg-tile-size. */
+:where(.kg-tiles) {
+  --_gap: 4px;
+  --_edge: 6px;
+  background-color: var(--kg-tile-a);
+  background-image:
+    linear-gradient(45deg, transparent calc(50% - var(--_gap)), var(--kg-tile-gap) 0 calc(50% + var(--_gap)), var(--kg-tile-edge) 0 calc(50% + var(--_edge)), transparent 0),
+    linear-gradient(-45deg, transparent calc(50% - var(--_gap)), var(--kg-tile-gap) 0 calc(50% + var(--_gap)), var(--kg-tile-edge) 0 calc(50% + var(--_edge)), transparent 0),
+    conic-gradient(from -45deg, var(--kg-tile-a) 25%, var(--kg-tile-b) 0 50%, var(--kg-tile-a) 0 75%, var(--kg-tile-b) 0);
+  background-size: var(--kg-tile-size, 240px) var(--kg-tile-size, 240px);
+}

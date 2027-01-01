@@ -1,0 +1,53 @@
+/* Tailwind CSS v4. Import after tailwindcss:
+     @import 'tailwindcss';
+     @import 'krugou-style/tailwind.css'; */
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css' layer(base);
+
+/* inline makes utilities read the --kg-* variables directly, so a nested
+   data-theme still works. */
+@theme inline {
+  --font-sans: var(--kg-font-sans);
+  --font-mono: var(--kg-font-mono);
+
+  --color-krugou-50: var(--kg-indigo-50);
+  --color-krugou-100: var(--kg-indigo-100);
+  --color-krugou-200: var(--kg-indigo-200);
+  --color-krugou-300: var(--kg-indigo-300);
+  --color-krugou-400: var(--kg-indigo-400);
+  --color-krugou-500: var(--kg-indigo-500);
+  --color-krugou-600: var(--kg-indigo-600);
+  --color-krugou-700: var(--kg-indigo-700);
+  --color-krugou-800: var(--kg-indigo-800);
+  --color-krugou-900: var(--kg-indigo-900);
+  --color-krugou-950: var(--kg-indigo-950);
+
+  --color-ink-50: var(--kg-ink-50);
+  --color-ink-100: var(--kg-ink-100);
+  --color-ink-200: var(--kg-ink-200);
+  --color-ink-300: var(--kg-ink-300);
+  --color-ink-400: var(--kg-ink-400);
+  --color-ink-500: var(--kg-ink-500);
+  --color-ink-600: var(--kg-ink-600);
+  --color-ink-700: var(--kg-ink-700);
+  --color-ink-800: var(--kg-ink-800);
+  --color-ink-900: var(--kg-ink-900);
+  --color-ink-950: var(--kg-ink-950);
+
+  --color-canvas: var(--kg-canvas);
+  --color-surface: var(--kg-surface);
+  --color-raised: var(--kg-raised);
+  --color-line: var(--kg-line);
+  --color-line-strong: var(--kg-line-strong);
+  --color-fg: var(--kg-fg);
+  --color-muted: var(--kg-muted);
+  --color-primary: var(--kg-primary);
+  --color-primary-hover: var(--kg-primary-hover);
+  --color-on-primary: var(--kg-on-primary);
+  --color-accent: var(--kg-accent);
+  --color-ring: var(--kg-ring);
+  --color-success: var(--kg-success);
+  --color-warning: var(--kg-warning);
+  --color-danger: var(--kg-danger);
+}
